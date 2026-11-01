@@ -2,23 +2,48 @@
     "version": "2.0.0",
     "tasks": [
         {
+            "label": "C++: Build Windows debug file",
+            "type": "process",
+            "command": "powershell.exe",
+            "args": [
+                "-NoProfile",
+                "-ExecutionPolicy", "Bypass",
+                "-File", "${workspaceFolder}/.vscode/build-debug.ps1",
+                "-SourceFile", "${file}",
+                "-BuildDirectory", "${env:TEMP}/aoj-cpp-debug"
+            ],
+            "problemMatcher": ["$gcc"]
+        },
+        {
             "label": "C++: Build active file",
             "type": "process",
             "command": "g++",
             "args": [
-                "-std=c++17", "-Wall", "-Wextra", "-g",
-                "${fileBasename}", "-o", "${fileBasenameNoExtension}.out"
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-g",
+                "${fileBasename}",
+                "-o",
+                "${fileBasenameNoExtension}.out"
             ],
             "windows": {
                 "args": [
-                    "-std=c++17", "-Wall", "-Wextra", "-g",
-                    "${fileBasename}", "-o", "${fileBasenameNoExtension}.exe"
+                    "-std=c++17",
+                    "-Wall",
+                    "-Wextra",
+                    "-g",
+                    "${fileBasename}",
+                    "-o",
+                    "${fileBasenameNoExtension}.exe"
                 ]
             },
             "options": {
                 "cwd": "${fileDirname}"
             },
-            "problemMatcher": ["$gcc"],
+            "problemMatcher": [
+                "$gcc"
+            ],
             "group": {
                 "kind": "build",
                 "isDefault": true
@@ -42,6 +67,32 @@
                 "panel": "dedicated",
                 "clear": true
             }
+        },
+        {
+            "type": "cppbuild",
+            "label": "C/C++: g++.exe アクティブなファイルのビルド",
+            "command": "g++",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-std=c++17",
+                "-Wall",
+                "-Wextra",
+                "-g",
+                "${fileBasename}",
+                "-o",
+                "${fileBasenameNoExtension}.exe"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": false
+            },
+            "detail": "デバッガーによって生成されたタスク。"
         }
     ]
 }

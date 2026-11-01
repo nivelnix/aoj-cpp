@@ -1,0 +1,27 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "C++: Debug active file",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${fileDirname}/${fileBasenameNoExtension}.out",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${fileDirname}",
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "miDebuggerPath": "gdb",
+            "preLaunchTask": "C++: Build active file",
+            "windows": {
+                "program": "${env:TEMP}/aoj-cpp-debug/active.exe",
+                "cwd": "${env:TEMP}/aoj-cpp-debug",
+                "preLaunchTask": "C++: Build Windows debug file",
+                "sourceFileMap": {
+                    "${env:TEMP}/aoj-cpp-debug": "${fileDirname}"
+                },
+                "miDebuggerPath": "C:/Program Files (x86)/mingw64/bin/gdb.exe"
+            }
+        }
+    ]
+}

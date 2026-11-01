@@ -25,7 +25,6 @@ PowerShellで `git --version` と `g++ --version` が実行できることを確
 
 たとえば `ITP1/ITP1_01_B/main.cpp` では、`3` を入力すると `27` が表示されます。
 タスクは保存済みのファイルをビルドするため、編集後は保存してから実行してください。
-この設定はビルド・通常実行用です。F5によるデバッグ設定は含みません。
 
 ### PowerShellでビルド・実行
 
@@ -66,7 +65,7 @@ aoj-cpp/
 ├── ITP1/
 │   ├── ITP1_01_A/
 │   │   └── main.cpp
-│   └── ITP1_02_C_未実施/
+│   └── ITP1_02_C/
 │       └── main.cpp
 ├── .vscode/
 │   └── tasks.json
@@ -98,7 +97,7 @@ READMEの問題IDはAOJ公式表記（例：`ITP1_2_C`）を使い、各フォ�
 - [x] [ITP1_1_D](ITP1/ITP1_01_D/)
 - [x] [ITP1_2_A](ITP1/ITP1_02_A/)
 - [x] [ITP1_2_B](ITP1/ITP1_02_B/)
-- [ ] [ITP1_2_C](ITP1/ITP1_02_C_未実施/)（未実施）
+- [x] [ITP1_2_C](ITP1/ITP1_02_C/)
 - [ ] [ITP1_2_D](ITP1/ITP1_02_D_未実施/)（未実施）
 - [ ] [ITP1_3_A](ITP1/ITP1_03_A_未実施/)（未実施）
 - [ ] [ITP1_3_B](ITP1/ITP1_03_B_未実施/)（未実施）
