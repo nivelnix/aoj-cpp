@@ -1,4 +1,5 @@
 {
+    "C_Cpp.default.cppStandard": "c++17",
     "[cpp]": {
         "editor.defaultFormatter": "ms-vscode.cpptools",
         "editor.formatOnSave": true
