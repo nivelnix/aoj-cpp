@@ -100,7 +100,7 @@ READMEの問題IDはAOJ公式表記（例：`ITP1_2_C`）を使い、各フォ�
 - [x] [ITP1_2_C](ITP1/ITP1_02_C/)
 - [x] [ITP1_2_D](ITP1/ITP1_02_D/)
 - [x] [ITP1_3_A](ITP1/ITP1_03_A/)
-- [ ] [ITP1_3_B](ITP1/ITP1_03_B_未実施/)（未実施）
+- [x] [ITP1_3_B](ITP1/ITP1_03_B/)
 - [ ] [ITP1_3_C](ITP1/ITP1_03_C_未実施/)（未実施）
 - [ ] [ITP1_3_D](ITP1/ITP1_03_D_未実施/)（未実施）
 - [ ] [ITP1_4_A](ITP1/ITP1_04_A_未実施/)（未実施）
